@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/outputs/
+/data/merged_dataset*/
+/tmp/
+/.cache/
+/.devin/config.local.json
+AGENTS.local.md
